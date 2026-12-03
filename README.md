@@ -14,25 +14,41 @@ Previously: Web3 Topic Lead at Porsche and CIO at HAVN Labs, where we raised **$
 
 <br><br>
 
-### Agent Skills
+<a name="agent-skills"></a>
 
-Reviewed workflows for Codex, Claude Code and Cursor, built from our daily engineering work.
+### Agent Skills & Code Quality
 
-<p align="center">
-  <a href="https://github.com/stark-ai-de/agent-skills"><img src="./assets/brands/agent-skills.svg" width="480" alt="Agent Skills by stark-ai-de — reusable workflows for AI coding agents"></a>
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p><b>Agent Skills</b></p>
+      <p><a href="https://github.com/stark-ai-de/agent-skills" title="Agent Skills"><img src="./assets/brands/agent-skills.svg" width="100%" alt="Agent Skills by stark-ai-de — reusable workflows for AI coding agents"></a></p>
+      <p>Reviewed workflows for Codex, Claude Code and Cursor.</p>
+      <p><a href="https://github.com/stark-ai-de/agent-skills">Repository</a> · <a href="https://stark-ai-de.github.io/agent-skills/">Catalog</a> · <a href="https://chatgpt.com/plugins/plugins_6a85d98a7bc48191879aedd91610271e">Plugin</a></p>
+      <p>
+        <a href="https://chatgpt.com/plugins/plugins_6a85d98a7bc48191879aedd91610271e"><img src="./assets/brands/chatgpt-plugin-badge.svg" alt="Available as a ChatGPT plugin"></a>
+        <a href="https://www.skills.sh/stark-ai-de/agent-skills"><img src="https://skills.sh/b/stark-ai-de/agent-skills" alt="Agent Skills on skills.sh"></a>
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p><b>Code Quality</b></p>
+      <p><a href="https://github.com/servrox/code-quality" title="Code Quality"><img src="https://raw.githubusercontent.com/servrox/code-quality/main/docs/assets/code-quality-banner.svg" width="100%" alt="Code Quality — code diagnostics and a dependency graph"></a></p>
+      <p>One quality gate for JavaScript and TypeScript projects.</p>
+      <p><a href="https://github.com/servrox/code-quality">Repository</a> · <a href="https://www.npmjs.com/package/@servrox/code-quality">npm</a> · <a href="https://github.com/stark-ai-de/agent-skills/tree/main/skills/engineering-workflows/code-quality">Setup skill</a></p>
+      <p><a href="https://www.npmjs.com/package/@servrox/code-quality"><img src="https://img.shields.io/npm/v/%40servrox%2Fcode-quality" alt="Code Quality npm version"></a></p>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <a href="https://chatgpt.com/plugins/plugins_6a85d98a7bc48191879aedd91610271e"><img src="./assets/brands/chatgpt-plugin-badge.svg" alt="Available as a ChatGPT plugin"></a>
-  <a href="https://www.skills.sh/stark-ai-de/agent-skills"><img src="https://skills.sh/b/stark-ai-de/agent-skills" alt="Agent Skills on skills.sh"></a>
-</p>
-
-**[Repository](https://github.com/stark-ai-de/agent-skills)** · **[Browse the catalog](https://stark-ai-de.github.io/agent-skills/)** · **[ChatGPT plugin](https://chatgpt.com/plugins/plugins_6a85d98a7bc48191879aedd91610271e)**
+<details>
+<summary>Featured agent skills</summary>
 
 - **[Jev Capability Advisor](https://stark-ai-de.github.io/agent-skills/skills/jev-capability-advisor/)** — Find suitable skills and MCP tools for the task.
 - **[Architecture Compass](https://stark-ai-de.github.io/agent-skills/skills/architecture-compass/)** — Hand-curated ADR guidance for architecture decisions.
 - **[Codex Spec Interviewer](https://stark-ai-de.github.io/agent-skills/skills/codex-spec-interviewer/)** — Turn fuzzy requirements into implementation-ready specs.
 - **[CodeGraph + ast-grep](https://stark-ai-de.github.io/agent-skills/skills/codegraph-ast-grep/)** — Explore code relationships and find structural patterns.
+
+</details>
 
 <br><br>
 

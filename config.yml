@@ -33,6 +33,7 @@ galaxy_arms:
     repos:
       - console-fx
       - stark-ai-de/agent-skills
+      - code-quality
 
 projects:
   - repo: "servrox/console-fx"
@@ -44,6 +45,9 @@ projects:
   - repo: "stark-ai-de/agent-skills"
     arm: 2
     description: "Practical skills for AI coding agents."
+  - repo: "servrox/code-quality"
+    arm: 2
+    description: "Shared quality checks for JavaScript and TypeScript."
 
 theme:
   dark: "deep-sky"

@@ -60,8 +60,15 @@ uv pip compile requirements-dev.in --constraint requirements.txt --python-versio
 
 ## Profile content and branding
 
-The public README presents Agent Skills first, followed by a three-column row
-for stark AI, servrox solutions and Panana Predictions. Each brand occupies
+The public README presents Agent Skills and Code Quality together in a compact
+two-column row. Each project has one sentence and direct links; the four featured
+agent skills remain in a collapsed details block. Keep setup instructions and
+the full tool list in the project repositories. The Code Quality artwork is
+loaded directly from its repository; both project images have the same 3:1 ratio
+and use percentage widths to fit their columns. Its setup link targets the
+specific companion skill, separately from the general Agent Skills plugin.
+
+A three-column row follows for stark AI, servrox solutions and Panana Predictions. Each brand occupies
 one cell, with its own logo, description and links. Images specify width only
 so GitHub can preserve their aspect ratio when constraining mobile columns.
 Discretionary soft hyphens (`&shy;`) in long words keep the three-column row within
