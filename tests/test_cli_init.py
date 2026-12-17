@@ -369,6 +369,21 @@ class TestTheWholeWizard:
         config, _asked = self.run(monkeypatch, tmp_path, answers, existing)
         validate_config(config)
 
+    @pytest.mark.parametrize("existing", ["", "# Keep this comment\n"])
+    def test_existing_empty_yaml_can_be_left_untouched(self, monkeypatch, tmp_path, existing):
+        from generator import cli_init
+        path = tmp_path / "config.yml"
+        path.write_text(existing, encoding="utf-8")
+        answers = dict(self.BASE, **{"config.yml already exists": "cancel", "Generate SVGs now": False})
+        script = Scripted(answers)
+        monkeypatch.setattr(cli_init, "inquirer", script)
+        monkeypatch.setattr(cli_init, "_CONFIG_PATH", str(path))
+
+        cli_init.run_init()
+
+        assert path.read_text(encoding="utf-8") == existing
+        assert script.asked == ["config.yml already exists. What would you like to do?"]
+
     def test_a_config_that_cannot_be_read_is_not_replaced_without_asking(self, monkeypatch, tmp_path):
         from generator import cli_init
         path = tmp_path / "config.yml"
