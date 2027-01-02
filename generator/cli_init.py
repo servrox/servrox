@@ -93,7 +93,9 @@ def _detect_existing_config():
         return None
     try:
         with open(path, "r", encoding="utf-8") as f:
-            return yaml.safe_load(f)
+            parsed = yaml.safe_load(f)
+            # Empty YAML is still an existing file; keep the edit/overwrite/cancel choice.
+            return {} if parsed is None else parsed
     except (yaml.YAMLError, UnicodeDecodeError, OSError):
         return UNREADABLE
 
